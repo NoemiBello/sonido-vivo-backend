@@ -94,7 +94,8 @@ public class PedidoService {
                                                 "El descuento del producto " + productoId +
                                                                 " no es válido.");
                         }
-
+                        
+                        //Consulta inventario para validar stock disponible
                         InventarioResponse inventario = productosInventarioClient.obtenerInventario(productoId);
 
                         if (inventario.stock() == null ||
